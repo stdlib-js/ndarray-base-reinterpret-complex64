@@ -139,6 +139,8 @@ console.log( ndarray2array( out ) );
 
 <!-- /.related -->
 
+<!-- Section for all links. Make sure to keep an empty line after the `section` element and another before the `/section` close. -->
+
 
 <section class="main-repo" >
 
@@ -155,11 +157,6 @@ For more information on the project, filing bug reports and feature requests, an
 [![Chat][chat-image]][chat-url]
 
 ---
-
-## License
-
-See [LICENSE][stdlib-license].
-
 
 ## Copyright
 
@@ -206,8 +203,6 @@ Copyright &copy; 2016-2026. The Stdlib [Authors][stdlib-authors].
 [esm-url]: https://github.com/stdlib-js/ndarray-base-reinterpret-complex64/tree/esm
 [esm-readme]: https://github.com/stdlib-js/ndarray-base-reinterpret-complex64/blob/esm/README.md
 [branches-url]: https://github.com/stdlib-js/ndarray-base-reinterpret-complex64/blob/main/branches.md
-
-[stdlib-license]: https://raw.githubusercontent.com/stdlib-js/ndarray-base-reinterpret-complex64/main/LICENSE
 
 [@stdlib/ndarray/ctor]: https://github.com/stdlib-js/ndarray-ctor
 
